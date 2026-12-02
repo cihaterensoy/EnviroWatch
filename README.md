@@ -25,11 +25,11 @@
 * Gerçek zamanlı araç ve çöp tespiti
 * Plaka tanıma ve OCR işlemleri
 * Etkin etiketleme ve veri artırma yöntemleri
-* Yüksek doğruluk oranları:
-
-  * Araç Tespiti: %95
-  * Çöp Tespiti: %90
-  * Ortalama Başarı: %92.5
+* **mAP@50:** %92.5 (Sınıf bazlı: Araç `%95`, Çöp `%90`)
+  * **mAP@50-95:** %69.1
+  * **Precision:** %93.0
+  * **Recall:** %85.8
+  * **Çıkarım Hızı:** ~3.8 ms/frame
 * Excel tabanlı veri kaydı (plaka, tarih, saat, açıklama)
 
 ## 📁 Veri Hazırlığı
